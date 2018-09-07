@@ -3,7 +3,9 @@
 2. Hreyfingu í tölvuleik er hægt að fá með sömu reikningsbrögðum og við notum í raunveruleikanum.
 
     acceleration = force / mass
+
     change in position = velocity * current time
+
     change in velocity = acceleration * current time
  
 3. 
